@@ -7,9 +7,9 @@ from odoo.tests import tagged
 from odoo.tests.common import TransactionCase
 
 import odoo.addons.wmds_cancel.controllers.cancel_dispatch as cancel_ctrl
-import odoo.addons.wmds.controllers.dispatch as dispatch_ctrl
-import odoo.addons.wmds.controllers.dispatch_session_controller as session_ctrl
-import odoo.addons.wmds.controllers.dock_n_bin as dock_n_bin_ctrl
+import odoo.addons.wmds_dispatch.controllers.dispatch as dispatch_ctrl
+import odoo.addons.wmds_dispatch.controllers.dispatch_session_controller as session_ctrl
+import odoo.addons.wmds_dispatch.controllers.dispatch_guide_controller as dock_n_bin_ctrl
 
 
 @tagged('post_install', '-at_install')

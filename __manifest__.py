@@ -7,7 +7,7 @@
     'category': 'Inventory/Inventory',
     'author': 'Wonderbrands',
     'license': 'LGPL-3',
-    'depends': ['wmds', 'sale_stock'],
+    'depends': ['wmds', 'wmds_dock', 'wmds_dispatch', 'sale_stock'],
     'data': [
         'security/ir.model.access.csv',
         'views/stock_warehouse_views.xml',
